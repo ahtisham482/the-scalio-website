@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import CompanyLine from "@/components/CompanyLine";
 
 const Privacy = () => {
   useEffect(() => {
@@ -29,7 +30,7 @@ const Privacy = () => {
           Privacy Policy
         </h1>
         <p className="text-muted-foreground font-body text-sm mb-12">
-          Last updated: April 11, 2026
+          Last updated: December 24, 2026
         </p>
 
         <div className="prose-custom space-y-8 font-body text-muted-foreground leading-[1.9] text-sm">
@@ -128,9 +129,74 @@ const Privacy = () => {
             </ul>
           </section>
 
+          <section id="amazon-data" className="scroll-mt-20">
+            <h2 className="text-xl font-display font-semibold text-foreground mb-3">
+              6. Amazon Seller Data (Scalio Control Panel)
+            </h2>
+            <p>
+              This section covers the business data we handle when you use our
+              software, the{" "}
+              <a href="/control-panel" className="text-primary underline">
+                Scalio Control Panel
+              </a>
+              .
+            </p>
+            <ul className="list-disc pl-6 mt-2 space-y-2">
+              <li>
+                <strong className="text-foreground">What we collect:</strong>{" "}
+                Products, stock levels and stock age, product size, sales
+                totals, Amazon fees and payouts. We collect it only after you
+                give permission. We do not request your customers&apos; names,
+                addresses, emails or phone numbers.
+              </li>
+              <li>
+                <strong className="text-foreground">How we use it:</strong> Only
+                to show you stock, order and cash plans for your own account,
+                and to provide the services you hired us for. We never sell it,
+                use it for advertising, or use one seller&apos;s data to help
+                another.
+              </li>
+              <li>
+                <strong className="text-foreground">
+                  How we store and protect it:
+                </strong>{" "}
+                Data travels over encrypted connections (HTTPS) and is kept in
+                private, access-controlled storage. Amazon access keys are kept
+                encrypted and are never shown in the software. Each person signs
+                in with their own Google account. Clients see only their own
+                account, and only our team members who need it can see client
+                accounts.
+              </li>
+              <li>
+                <strong className="text-foreground">Who we share it with:</strong>{" "}
+                Only the companies that run the software for us: Vercel
+                (hosting) and GitHub (private storage). If you or our team use
+                the panel&apos;s optional connection to the Claude AI assistant,
+                the figures needed to answer a question are sent to Anthropic,
+                which provides Claude. We may also share data when the law
+                requires it.
+              </li>
+              <li>
+                <strong className="text-foreground">
+                  How long we keep it and how we delete it:
+                </strong>{" "}
+                We keep it only while you use the software. You can remove our
+                access at any time in Seller Central, or email us to ask for
+                deletion. We permanently delete your Amazon data within 30 days
+                after you remove access, stop using the software, or Amazon asks
+                us to delete it, unless the law requires us to keep it longer.
+              </li>
+              <li>
+                <strong className="text-foreground">If something goes wrong:</strong>{" "}
+                If we find a security incident that involves Amazon data, we
+                notify Amazon within 24 hours and tell affected clients.
+              </li>
+            </ul>
+          </section>
+
           <section>
             <h2 className="text-xl font-display font-semibold text-foreground mb-3">
-              6. Contact Us
+              7. Contact Us
             </h2>
             <p>
               If you have questions about this privacy policy or how we handle
@@ -148,6 +214,7 @@ const Privacy = () => {
         <p className="text-xs text-muted-foreground/60 font-body">
           &copy; {new Date().getFullYear()} The Scalio. All rights reserved.
         </p>
+        <CompanyLine />
       </footer>
     </div>
   );

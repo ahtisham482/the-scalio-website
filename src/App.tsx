@@ -10,6 +10,7 @@ import Index from "./pages/Index";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
 import ServicePage from "./pages/ServicePage";
+import ControlPanel from "./pages/ControlPanel";
 import NotFound from "./pages/NotFound";
 import PageTransition from "./components/PageTransition";
 
@@ -74,6 +75,14 @@ const AnimatedRoutes = () => {
           element={
             <PageTransition>
               <ServicePage />
+            </PageTransition>
+          }
+        />
+        <Route
+          path="/control-panel"
+          element={
+            <PageTransition>
+              <ControlPanel />
             </PageTransition>
           }
         />

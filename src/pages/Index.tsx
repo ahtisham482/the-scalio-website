@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
-import LogoMarquee from "@/components/LogoMarquee";
 import AboutSection from "@/components/AboutSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
 import ServicesSection from "@/components/ServicesSection";
@@ -72,7 +71,6 @@ const Index = () => {
       <Navbar />
       <main id="main-content">
         <HeroSection />
-        <LogoMarquee />
         <AboutSection />
         <HowItWorksSection />
         <ServicesSection />
