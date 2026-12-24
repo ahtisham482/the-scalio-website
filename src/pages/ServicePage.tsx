@@ -3,7 +3,6 @@ import { useParams, Navigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   Check,
-  TrendingUp,
   Users,
   ArrowUpRight,
   ShieldCheck,
@@ -15,6 +14,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import CompanyLine from "@/components/CompanyLine";
 
 const easeOutExpo = [0.16, 1, 0.3, 1] as const;
 
@@ -82,12 +82,6 @@ const ServicePage = () => {
           </p>
 
           <div className="flex flex-wrap gap-4">
-            <div className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-dashed border-primary/20 bg-primary/[0.03]">
-              <TrendingUp className="w-3.5 h-3.5 text-primary/50" />
-              <span className="text-xs font-mono tracking-wider text-primary/60 uppercase">
-                {service.metric}
-              </span>
-            </div>
             <div className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-border/40 bg-card/30">
               <Users className="w-3.5 h-3.5 text-muted-foreground/50" />
               <span className="text-xs font-body text-muted-foreground">
@@ -245,6 +239,7 @@ const ServicePage = () => {
         <p className="text-xs text-muted-foreground/60 font-body">
           &copy; {new Date().getFullYear()} The Scalio. All rights reserved.
         </p>
+        <CompanyLine />
       </footer>
     </div>
   );

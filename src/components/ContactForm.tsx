@@ -104,16 +104,9 @@ const ContactForm = () => {
           account review.
         </p>
         <p className="text-muted-foreground/60 font-body text-xs mb-6">
-          In the meantime, check out how we&apos;ve helped brands like yours.
+          In the meantime, our FAQ answers the most common questions.
         </p>
         <div className="flex flex-wrap gap-3 justify-center">
-          <a
-            href="#case-studies"
-            className="text-xs font-mono tracking-wider text-primary hover:underline"
-          >
-            View Case Studies
-          </a>
-          <span className="text-border">|</span>
           <a
             href="#faq"
             className="text-xs font-mono tracking-wider text-primary hover:underline"

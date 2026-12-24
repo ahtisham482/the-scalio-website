@@ -23,10 +23,9 @@ export interface ServiceDetail {
   icon: LucideIcon;
   title: string;
   hook: string;
-  metric: string;
   deliverables: string[];
   bestFor: string;
-  caseStudyLink: string;
+  caseStudyLink?: string;
   caseStudyTeaser?: string;
   heroDescription: string;
   process: ProcessStep[];
@@ -39,7 +38,6 @@ export const services: ServiceDetail[] = [
     icon: Search,
     title: "Product Research & Launch",
     hook: "Go from idea to first sale in 4-6 weeks",
-    metric: "X products launched",
     deliverables: [
       "Market & demand analysis",
       "Competitor mapping & gap identification",
@@ -50,8 +48,6 @@ export const services: ServiceDetail[] = [
     ],
     bestFor:
       "New sellers launching their first product, or established brands expanding their catalog",
-    caseStudyLink: "/#case-studies",
-    caseStudyTeaser: "Lumiere Home: $0 → $92K/mo in 6 months",
     heroDescription:
       "Launching on Amazon without a strategy is like opening a store in the desert. We use proprietary data tools to identify high-demand, low-competition opportunities — then execute a complete go-to-market plan that gets you ranked, reviewed, and revenue-generating within weeks, not months.",
     process: [
@@ -99,7 +95,6 @@ export const services: ServiceDetail[] = [
     icon: Megaphone,
     title: "Amazon PPC Management",
     hook: "Turn ad spend into profitable organic rank",
-    metric: "Avg X% ACoS reduction",
     deliverables: [
       "Campaign architecture & restructuring",
       "Daily bid optimization",
@@ -109,8 +104,6 @@ export const services: ServiceDetail[] = [
       "Dedicated PPC strategist",
     ],
     bestFor: "Brands spending $2K+/month on Amazon ads who want better returns",
-    caseStudyLink: "/#case-studies",
-    caseStudyTeaser: "PeakFit: ACoS dropped 68% → 18%",
     heroDescription:
       "Most Amazon sellers waste 30-50% of their ad budget on poorly structured campaigns. We rebuild your PPC from the ground up — creating a campaign architecture that maximizes every dollar, drives organic rank, and turns advertising from a cost center into a profit engine.",
     process: [
@@ -158,7 +151,6 @@ export const services: ServiceDetail[] = [
     icon: BarChart3,
     title: "Listing Optimization",
     hook: "Convert more browsers into buyers",
-    metric: "Avg X% conversion lift",
     deliverables: [
       "SEO-optimized titles & bullet points",
       "A+ Content design & copywriting",
@@ -167,8 +159,6 @@ export const services: ServiceDetail[] = [
       "Competitor split testing",
     ],
     bestFor: "Sellers with traffic but low conversion rates",
-    caseStudyLink: "/#case-studies",
-    caseStudyTeaser: "PeakFit: 1,442% revenue growth",
     heroDescription:
       "Your listing is your storefront. If it doesn't convert, no amount of advertising will save it. We combine data-driven keyword research with conversion copywriting and premium visual design to create listings that turn browsers into buyers — typically improving conversion rates by 25-40%.",
     process: [
@@ -216,7 +206,6 @@ export const services: ServiceDetail[] = [
     icon: Package,
     title: "Supply Chain & Logistics",
     hook: "Never stock out. Never over-order.",
-    metric: "X brands managed",
     deliverables: [
       "Demand forecasting & planning",
       "Freight forwarding coordination",
@@ -226,8 +215,6 @@ export const services: ServiceDetail[] = [
       "Supplier sourcing & negotiation",
     ],
     bestFor: "Sellers scaling past $20K/month who need inventory reliability",
-    caseStudyLink: "/#case-studies",
-    caseStudyTeaser: "Alpine Gear: scaled to $320K/mo",
     heroDescription:
       "Stock-outs kill your ranking. Over-ordering kills your cash flow. We build an inventory management system around your business — with demand forecasting, automated restock alerts, and freight coordination — so you never lose a sale to poor planning.",
     process: [
@@ -275,7 +262,6 @@ export const services: ServiceDetail[] = [
     icon: ShieldCheck,
     title: "Account Health & Compliance",
     hook: "Sleep well knowing your account is protected",
-    metric: "X% reinstatement success",
     deliverables: [
       "Policy compliance monitoring",
       "Listing suppression resolution",
@@ -285,7 +271,6 @@ export const services: ServiceDetail[] = [
       "Preventive health audits",
     ],
     bestFor: "Any seller who depends on Amazon for revenue",
-    caseStudyLink: "/#case-studies",
     heroDescription:
       "One policy violation can shut down your entire business overnight. We proactively monitor your account health, resolve listing suppressions before they escalate, and maintain compliance across every Amazon policy. If the worst happens, our reinstatement team has your back.",
     process: [
@@ -333,7 +318,6 @@ export const services: ServiceDetail[] = [
     icon: TrendingUp,
     title: "Brand Growth & Expansion",
     hook: "Grow beyond Amazon into a real brand",
-    metric: "X marketplaces covered",
     deliverables: [
       "Walmart marketplace launch",
       "Amazon EU / UK / CA expansion",
@@ -342,8 +326,6 @@ export const services: ServiceDetail[] = [
       "International market analysis",
     ],
     bestFor: "Profitable US Amazon sellers ready to diversify revenue",
-    caseStudyLink: "/#case-studies",
-    caseStudyTeaser: "Alpine Gear: 611% growth in 12 months",
     heroDescription:
       "Relying on a single marketplace is a business risk. Once your US Amazon business is profitable, we help you expand into new channels — Walmart, Amazon EU/UK/CA, and direct-to-consumer — building a real brand that isn't dependent on any single platform.",
     process: [

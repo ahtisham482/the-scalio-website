@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import CompanyLine from "@/components/CompanyLine";
 
 const Terms = () => {
   useEffect(() => {
@@ -29,7 +30,7 @@ const Terms = () => {
           Terms of Service
         </h1>
         <p className="text-muted-foreground font-body text-sm mb-12">
-          Last updated: April 11, 2026
+          Last updated: December 24, 2026
         </p>
 
         <div className="space-y-8 font-body text-muted-foreground leading-[1.9] text-sm">
@@ -80,7 +81,12 @@ const Terms = () => {
               strategies, data, and proprietary methods shared during the
               engagement. This obligation survives termination of services. We
               will never share your Amazon account data, sales figures, or
-              business strategies with any third party.
+              business strategies with any third party, except the service
+              providers that run our software, as listed in our{" "}
+              <a href="/privacy#amazon-data" className="text-primary underline">
+                Privacy Policy
+              </a>
+              .
             </p>
           </section>
 
@@ -154,6 +160,7 @@ const Terms = () => {
         <p className="text-xs text-muted-foreground/60 font-body">
           &copy; {new Date().getFullYear()} The Scalio. All rights reserved.
         </p>
+        <CompanyLine />
       </footer>
     </div>
   );

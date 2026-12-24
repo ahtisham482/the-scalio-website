@@ -98,7 +98,7 @@ const HeroSection = () => {
               <span className="absolute inset-0 rounded-full bg-primary animate-ping opacity-75" />
               <span className="relative w-1.5 h-1.5 rounded-full bg-primary block" />
             </span>
-            200+ Amazon Brands Scaled &middot; 97% Stay
+            PPC &middot; Listings &middot; Supply Chain
           </span>
         </motion.div>
 
@@ -129,8 +129,7 @@ const HeroSection = () => {
         >
           Every month without optimized PPC is revenue you won&apos;t recover.
           We handle your ads, listings, and supply chain — with a dedicated
-          strategist who reports to you weekly. Not a VA. Not a dashboard. A
-          partner who owns the outcome.
+          strategist who reports to you weekly. Not a VA. A partner who owns the outcome.
         </motion.p>
 
         {/* Trust badges — Level 4: each arrives from its OWN direction
@@ -143,10 +142,10 @@ const HeroSection = () => {
             className="flex flex-col items-center gap-0.5"
           >
             <span className="text-2xl md:text-3xl font-display font-bold text-foreground">
-              200+
+              Weekly
             </span>
             <span className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground font-mono">
-              Brands Scaled
+              Strategy Calls
             </span>
           </motion.div>
           <div className="w-px h-8 bg-border hidden sm:block" />
@@ -156,10 +155,10 @@ const HeroSection = () => {
             className="flex flex-col items-center gap-0.5"
           >
             <span className="text-2xl md:text-3xl font-display font-bold text-foreground">
-              $50M+
+              Monthly
             </span>
             <span className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground font-mono">
-              Revenue Generated
+              No Lock-In
             </span>
           </motion.div>
           <div className="w-px h-8 bg-border hidden sm:block" />
@@ -169,10 +168,10 @@ const HeroSection = () => {
             className="flex flex-col items-center gap-0.5"
           >
             <span className="text-2xl md:text-3xl font-display font-bold text-foreground">
-              97%
+              Free
             </span>
             <span className="text-[10px] tracking-[0.15em] uppercase text-muted-foreground font-mono">
-              Client Retention
+              First Audit
             </span>
           </motion.div>
         </div>

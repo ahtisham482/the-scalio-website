@@ -66,7 +66,7 @@ const faqCategories: FAQCategory[] = [
       {
         question: "What makes you different from other Amazon agencies?",
         answer:
-          "We're operators, not consultants. Our team has managed over $50M in Amazon revenue across 200+ brands. We combine proprietary data tools, daily PPC optimization, and a dedicated account manager — not a junior VA checking in once a week. You'll have direct access to the people doing the work, not a sales team.",
+          "We're operators, not consultants. We combine proprietary data tools, daily PPC optimization, and a dedicated account manager — not a junior VA checking in once a week. You'll have direct access to the people doing the work, not a sales team.",
       },
       {
         question:

@@ -5,7 +5,9 @@ const ease = [0.16, 1, 0.3, 1];
 
 const PageTransition = ({ children }: { children: React.ReactNode }) => {
   useEffect(() => {
-    window.scrollTo(0, 0);
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
   }, []);
 
   return (
