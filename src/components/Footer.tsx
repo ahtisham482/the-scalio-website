@@ -11,8 +11,6 @@ const footerLinks = {
     { label: "Scalio Control Panel", href: "/control-panel" },
     { label: "About", href: "#about" },
     { label: "How It Works", href: "#how-it-works" },
-    { label: "Case Studies", href: "#case-studies" },
-    { label: "Testimonials", href: "#testimonials" },
     { label: "FAQ", href: "#faq" },
     { label: "Contact", href: "#contact" },
   ],
