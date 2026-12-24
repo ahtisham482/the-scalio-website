@@ -72,7 +72,7 @@ const faqCategories: FAQCategory[] = [
         question:
           "What results can I realistically expect in 30, 60, and 90 days?",
         answer:
-          "30 days: Listings fully optimized, PPC restructured, keyword gaps identified and targeted. 60 days: 15-30% improvement in conversion rate, ACoS reduction of 10-25%, organic ranking improvements. 90 days: 2-5x revenue growth trajectory established, profitable PPC structure, page 1 rankings for primary keywords. These are typical ranges — your actual results depend on your product, category, and starting point.",
+          "30 days: Listings fully optimized, PPC restructured, keyword gaps identified and targeted. 60 days: We compare conversion rate, ACoS and organic rank with your starting numbers and adjust the plan. 90 days: A clear view of what is working and the next steps for growth. We do not promise fixed numbers — results depend on your product, category, and starting point.",
       },
       {
         question: "Will I have visibility into what you're doing?",
