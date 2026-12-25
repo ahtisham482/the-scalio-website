@@ -53,6 +53,9 @@ const FounderSection = () => {
             There&apos;s a difference — and it&apos;s worth millions to the
             brands that understand it.&rdquo;
           </p>
+          <footer className="mt-5 text-sm font-body text-muted-foreground">
+            — Syed Rashid Ali, Founder, The Scalio
+          </footer>
         </motion.blockquote>
 
         {/* Paragraphs: delay 0.24 */}
